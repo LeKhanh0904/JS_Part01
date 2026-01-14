@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>Dolphins Score:</div>
+    <input type="text" id="DScore1" value="96">
+    <input type="text" id="DScore2" value="108">
+    <input type="text" id="DScore3" value="89">
+    <div>Koalas Score:</div>
+    <input type="text" id="KScore1" value="88">
+    <input type="text" id="KScore2" value="91">
+    <input type="text" id="KScore3" value="110">
+    <div>
+        <button id="btnCal">Cal</button>
+    </div>
+
+
+
+
+    <script>
+        // var DScore1 = parseInt(document.getElementById("DScore1").value);
+        // var DScore2 = parseInt(document.getElementById("DScore2").value);
+        // var DScore3 = parseInt(document.getElementById("DScore3").value);
+
+        // var KScore1 = parseInt(document.getElementById("KScore1").value);
+        // var KScore2 = parseInt(document.getElementById("KScore2").value);
+        // var KScore3 = parseInt(document.getElementById("KScore3").value);
+
+        // var DScore_Ave = (DScore1 + DScore2 + DScore3)/3;
+        // var KScore_Ave = (KScore1 + KScore2 + KScore3)/3;                                                                                                             
+
+        btnCal.onclick = () => {
+            var DScore1 = parseInt(document.getElementById("DScore1").value);
+            var DScore2 = parseInt(document.getElementById("DScore2").value);
+            var DScore3 = parseInt(document.getElementById("DScore3").value);
+
+            var KScore1 = parseInt(document.getElementById("KScore1").value);
+            var KScore2 = parseInt(document.getElementById("KScore2").value);
+            var KScore3 = parseInt(document.getElementById("KScore3").value);
+
+            var DScore_Ave = (DScore1 + DScore2 + DScore3)/3;
+            var KScore_Ave = (KScore1 + KScore2 + KScore3)/3;
+
+            console.log(DScore_Ave);
+            console.log(KScore_Ave);
+
+            if(DScore_Ave > KScore_Ave){
+                console.log("Dolphins team win! (" + DScore_Ave.toFixed(1) + ">" + KScore_Ave.toFixed(1) + ")" );
+            } else {
+                console.log("Koalas team win! (" + KScore_Ave.toFixed(1) + ">" + DScore_Ave.toFixed(1) + ")" );
+            }
+        }
+
+
+
+    </script>  
+</body>
+</html>

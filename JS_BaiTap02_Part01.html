@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="Mmass" value="78">
+    <input type="text" name="" id="Mheight" value="1.69">
+    <input type="text" name="" id="Jmass" value="92">
+    <input type="text" name="" id="Jheight" value="1.95">
+    <button id="btnCal">Cal</button>
+
+
+
+
+    <script>
+        // var Mmass = document.getElementById("Mmass").value;
+        // var Mheight = document.getElementById("Mheight").value;
+        // var Jmass = document.getElementById("Jmass").value;
+        // var Jheight = document.getElementById("Jheight").value;
+        // var MBMI = Mmass / Math.pow(Mheight, 2);
+        // var JBMI = Jmass / Math.pow(Jheight, 2);
+
+        btnCal.onclick = () => {
+            var Mmass = document.getElementById("Mmass").value;
+            var Mheight = document.getElementById("Mheight").value;
+            var Jmass = document.getElementById("Jmass").value;
+            var Jheight = document.getElementById("Jheight").value;
+            var MBMI = Mmass / Math.pow(Mheight, 2);
+            var JBMI = Jmass / Math.pow(Jheight, 2);
+
+            console.log(MBMI);
+            console.log(JBMI);
+
+            var markHigherBMI = MBMI > JBMI;
+            if(markHigherBMI){
+                console.log("Mark's BMI(" + MBMI.toFixed(1) + ") is higher than John's (" + JBMI.toFixed(1) +")!");
+            } else {
+                console.log("Join's BMI(" + JBMI.toFixed(1) + ") is higher than Mark's (" + MBMI.toFixed(1) +")!");
+            }
+        }
+
+
+
+    </script>                                                                                                                           
+</body>
+</html>                                                                                                                                                 
